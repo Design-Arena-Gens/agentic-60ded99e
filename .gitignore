@@ -883,8 +883,10 @@ venv.bak/
 *.json
 *.xml
 *.parquet
-data/
-datasets/
+ data/
+ datasets/
+!data/
+!data/**
 
 # ===== CUSTOM PROJECT FILES =====
 # Add any project-specific ignores here

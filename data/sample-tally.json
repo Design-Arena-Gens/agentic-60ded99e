@@ -1,0 +1,50 @@
+[
+  {
+    "supplierName": "Alpha Components Pvt Ltd",
+    "supplierGstin": "27AAAAA0000A1Z5",
+    "invoiceNumber": "INV001",
+    "invoiceDate": "2024-03-12",
+    "taxableValue": 50000,
+    "taxValue": 9000,
+    "totalValue": 59000,
+    "placeOfSupply": "Maharashtra",
+    "section": "B2B",
+    "ledgerName": "Alpha Components",
+    "voucherType": "Purchase",
+    "purchaseCategory": "Raw Material",
+    "gstCategory": "regular",
+    "importDate": "2024-03-31"
+  },
+  {
+    "supplierName": "Beta Industrial Supplies",
+    "supplierGstin": "29BBBBB0000B1Z6",
+    "invoiceNumber": "INV887",
+    "invoiceDate": "2024-03-20",
+    "taxableValue": 32050,
+    "taxValue": 5770,
+    "totalValue": 37820,
+    "placeOfSupply": "Karnataka",
+    "section": "B2B",
+    "ledgerName": "Beta Industrial",
+    "voucherType": "Purchase",
+    "purchaseCategory": "Capex",
+    "gstCategory": "regular",
+    "importDate": "2024-03-31"
+  },
+  {
+    "supplierName": "Delta Safety Equipments",
+    "supplierGstin": "27DDDDD0000D1Z8",
+    "invoiceNumber": "INV990",
+    "invoiceDate": "2024-03-25",
+    "taxableValue": 15000,
+    "taxValue": 2700,
+    "totalValue": 17700,
+    "placeOfSupply": "Maharashtra",
+    "section": "B2B",
+    "ledgerName": "Delta Safety",
+    "voucherType": "Purchase",
+    "purchaseCategory": "Consumables",
+    "gstCategory": "regular",
+    "importDate": "2024-03-31"
+  }
+]

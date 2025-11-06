@@ -1,0 +1,50 @@
+[
+  {
+    "supplierName": "Alpha Components Pvt Ltd",
+    "supplierGstin": "27AAAAA0000A1Z5",
+    "invoiceNumber": "INV001",
+    "invoiceDate": "2024-03-12",
+    "taxableValue": 50000,
+    "taxValue": 9000,
+    "totalValue": 59000,
+    "placeOfSupply": "Maharashtra",
+    "section": "B2B",
+    "documentType": "invoice",
+    "filingPeriod": "03-2024",
+    "counterpartyState": "MAHARASHTRA",
+    "filingStatus": "accepted",
+    "itcEligibility": "eligible"
+  },
+  {
+    "supplierName": "Beta Industrial Supplies",
+    "supplierGstin": "29BBBBB0000B1Z6",
+    "invoiceNumber": "INV887",
+    "invoiceDate": "2024-03-18",
+    "taxableValue": 32000,
+    "taxValue": 5760,
+    "totalValue": 37760,
+    "placeOfSupply": "Karnataka",
+    "section": "B2B",
+    "documentType": "invoice",
+    "filingPeriod": "03-2024",
+    "counterpartyState": "KARNATAKA",
+    "filingStatus": "uploaded",
+    "itcEligibility": "eligible"
+  },
+  {
+    "supplierName": "Gamma Chemicals LLP",
+    "supplierGstin": "27GGGGG0000C1Z7",
+    "invoiceNumber": "CN112",
+    "invoiceDate": "2024-03-05",
+    "taxableValue": -5000,
+    "taxValue": -900,
+    "totalValue": -5900,
+    "placeOfSupply": "Maharashtra",
+    "section": "Credit Note",
+    "documentType": "credit_note",
+    "filingPeriod": "03-2024",
+    "counterpartyState": "MAHARASHTRA",
+    "filingStatus": "accepted",
+    "itcEligibility": "reversal"
+  }
+]
